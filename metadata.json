@@ -1,0 +1,6 @@
+{
+  "name": "Kepler's Laws Simulation",
+  "description": "Interactive orbital mechanics and Kepler's Three Laws simulation in pure HTML/JS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
